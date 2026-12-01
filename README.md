@@ -27,7 +27,7 @@ Para testar o build de produção localmente:
 
 ```bash
 NEXT_PUBLIC_SITE_URL=http://localhost:3000 npm run build
-npm run start -- --hostname 0.0.0.0 --port 3000
+npx serve out -l 3000
 ```
 
 ## Configuração

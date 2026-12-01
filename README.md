@@ -58,3 +58,7 @@ npm run build
 - Confirmar quais marketplaces devem aparecer como ativos ou “em breve”.
 
 Essas pendências não impedem a execução local. A página não cria contatos ou links oficiais quando os valores não foram fornecidos.
+
+## Publicação (GitHub Pages)
+
+O site é exportado como estático (`output: "export"`, saída em `out/`) e publicado em `https://koisas.net` pelo workflow `.github/workflows/deploy.yml` a cada push em `main`. O domínio fica em `public/CNAME`. Em Settings → Pages, a origem deve ser "GitHub Actions".

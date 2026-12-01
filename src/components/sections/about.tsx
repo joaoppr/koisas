@@ -26,7 +26,7 @@ export function About() {
               De uma loja física a uma marca presente no Brasil inteiro.
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-plum-700">
-              A Koisas nasceu da vontade de empreender e de seis anos de preparo. Hoje atua com foco na inovação das pequenas e grandes coisas, sempre instigada a gerar mais com menos.
+              O Koisas nasceu da vontade de empreender e de seis anos de preparo. Hoje atua com foco na inovação das pequenas e grandes coisas, sempre instigada a gerar mais com menos.
             </p>
             <figure className="mt-8 rounded-3xl bg-white p-7 shadow-soft ring-1 ring-plum-800/5">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-plum-500">Nosso propósito</p>
